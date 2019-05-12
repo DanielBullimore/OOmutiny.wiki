@@ -4,21 +4,21 @@
 This document describes how to use my agile development method D.B.TDD, or Daniel Bullimore's Test Driven Design. D.B.TDD is a combination of F.D.D and T.D.D. Features are planned in more detail closer to their development time and developed in an ordered and prioritized way.
 A features code shouldn't be deleted until all tests are passed, make a copy then comment out the old code or rename the file. 
 
-## Feature List
+## 1. Feature List
 Make a list of all the things the software must be programmed to perform. Put the list into a table so each feature has a name and description. Insure the description states what the feature preforms and what objects the user interacts with to trigger a feature or process. Also mention any features that interact with each other and how the interaction will be perceived by users. Detail is good here. Prioritize the list, prioritized by most required first and lest required last. Feature dependencies also need consideration when prioritizing a feature list. 
 
 
-## Testing Plan
+## 2. Testing Plan
 Design a test for each feature that will prove the feature is operating correctly and conforms to all requirements. Either manual and or programmatic test can be used.
 
-## Results Register
+## 3. Results Register
 Make a table document for each feature to record the test results in. Record the test results for each test conducted
 
-## Prototyping
+## 4. Prototyping
 Build the GUI showing all the objects mentioned in your feature list
 
 
-## Method
+## 5. Method
 Select the highest priority incomplete feature from Feature List. Complete detailed planning of that feature (low level DFD, database diagrams, work breakdown etc.) then:
 
 ### Start Test Phase
@@ -52,7 +52,7 @@ Request change, update feature list keeping the old description and adding the n
 2. Can the feature be left out?
 Request change to abort feature development
 
-## Progress
+## 6. Progress
 Progress will be measured during agile development by giving all tasks an initial completeness of 0%. The completeness will be added to or subtracted from according to these rules:
 
 Initial feature base code is written +30%
@@ -67,4 +67,4 @@ Enters change control -30%
 Over all progress will be measured using the total number of complete features out of total number of features in the Feature List.
 
 
-Finally write user documentation.
+## 7. Finally write user documentation.
