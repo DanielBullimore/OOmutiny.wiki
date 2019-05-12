@@ -1,7 +1,7 @@
 # Daniel Bullimore's Test Driven Design Method
 
 ## Introduction
-This document describes how to use my agile development method DTDD, or Daniel's Test Driven Design. D.B.TDD is a combination of F.D.D and T.D.D. Features are planned in more detail closer to their development time and developed in an ordered and prioritized way.
+This document describes how to use my agile development method D.B.TDD, or Daniel Bullimore's Test Driven Design. D.B.TDD is a combination of F.D.D and T.D.D. Features are planned in more detail closer to their development time and developed in an ordered and prioritized way.
 A features code shouldn't be deleted until all tests are passed, make a copy then comment out the old code or rename the file. 
 
 ## Feature List
