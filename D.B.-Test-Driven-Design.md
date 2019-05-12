@@ -2,7 +2,7 @@
 
 ## Introduction
 This document describes how to use my agile development method D.B.TDD, or Daniel Bullimore's Test Driven Design. D.B.TDD is a combination of F.D.D and T.D.D. Features are planned in more detail closer to their development time and developed in an ordered and prioritized way.
-A features code shouldn't be deleted until all tests are passed, make a copy then comment out the old code or rename the file. 
+A features failed code shouldn't be deleted until all tests are passed, make a copy then comment out the old code or rename the file. 
 
 ## 1. Feature List
 Make a list of all the things the software must be programmed to perform. Put the list into a table so each feature has a name and description. Insure the description states what the feature preforms and what objects the user interacts with to trigger a feature or process. Also mention any features that interact with each other and how the interaction will be perceived by users. Detail is good here. Prioritize the list, prioritized by most required first and lest required last. Feature dependencies also need consideration when prioritizing a feature list. 
