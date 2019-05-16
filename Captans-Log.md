@@ -1,0 +1,1 @@
+**16/5/2019** - I've been sorting all the documentation and structer to start developing this library. Clearly the captains log document has started and I've also added the first feature to the projects CORE Feature List. I have named OOmutiny's first of many development cycles CORE.
