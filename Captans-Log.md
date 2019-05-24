@@ -1,1 +1,3 @@
 **16/5/2019** - I've been sorting all the documentation and structer to start developing this library. Clearly the captains log document has started and I've also added the first feature to the projects CORE Feature List. I have named OOmutiny's first of many development cycles CORE.
+
+**24/5/2019** -Its been a slow week on OoMutiny. I have made little headway on a testing plan for our first feature 0.0 Master Class. It is however friday today, the freight has been loaded and this weekend is set aside for housework and knocking off 0.0.
