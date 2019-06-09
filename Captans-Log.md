@@ -2,5 +2,5 @@
 
 **24/5/2019** -Its been a slow week on OoMutiny. I have made little headway on a testing plan for our first feature 0.0 Master Class. It is however friday today, the freight has been loaded and this weekend is set aside for housework and knocking off 0.0.
 
-**10/5/2019** put a lot of hours into CORE feature list item descriptions and testing plan for feature 0.0. 
+**10/6/2019** put a lot of hours into CORE feature list item descriptions and testing plan for feature 0.0. 
 A UML Class diagram is slowly coming together in the high level feature list issue. A milestone due date has been set for CORE feature list, 19th of June. Get it done.
