@@ -4,3 +4,5 @@
 
 **10/6/2019** put a lot of hours into CORE feature list item descriptions and testing plan for feature 0.0. 
 A UML Class diagram is slowly coming together in the high level feature list issue. A milestone due date has been set for CORE feature list, 19th of June. Get it done.
+
+**11/6/2019** Chugging the big picture though logical decomposition AKA working on the UML diagram and feature list.  
