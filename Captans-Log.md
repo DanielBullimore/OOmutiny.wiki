@@ -6,3 +6,5 @@
 A UML Class diagram is slowly coming together in the high level feature list issue. A milestone due date has been set for CORE feature list, 19th of June. Get it done.
 
 **11/6/2019** Chugging the big picture though logical decomposition AKA working on the UML diagram and feature list.  
+
+**17/6/2019** Completed 0.0 Mutiny, 1.0 ListBox, 2.0 Web Request and 3.0 TabPanel feature lists.
