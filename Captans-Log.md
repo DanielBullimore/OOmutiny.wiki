@@ -7,4 +7,6 @@ A UML Class diagram is slowly coming together in the high level feature list iss
 
 **11/6/2019** Chugging the big picture though logical decomposition AKA working on the UML diagram and feature list.  
 
-**17/6/2019** Completed 0.0 Mutiny, 1.0 ListBox, 2.0 Web Request and 3.0 TabPanel feature lists.
+**17/6/2019** Completed 0.0 Mutiny, 1.0 ListBox, 2.0 Web Request and 3.0 TabPanel feature discriptions.
+
+**18/06/2019** Completed feature description for 0.1 Point. Added OoColor class to UML Class diagram.
