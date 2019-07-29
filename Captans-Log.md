@@ -12,3 +12,5 @@ A UML Class diagram is slowly coming together in the high level feature list iss
 **18/06/2019** Completed feature description for 0.1 Point. Added OoColor class to UML Class diagram.
 
 **26/7/2019** Completed feature description for 0.2 OoColor added OoText
+
+**29/7/2019** Completed OoText (OoPointRegionText.class.js)
