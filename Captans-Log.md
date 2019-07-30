@@ -14,3 +14,5 @@ A UML Class diagram is slowly coming together in the high level feature list iss
 **26/7/2019** Completed feature description for 0.2 OoColor added OoText
 
 **29/7/2019** Completed OoText (OoPointRegionText.class.js)
+
+**29/7/2019** I have been working on the feature description for 0.1.1 Region[OoPointRegion]-(OoPointRegion.class.js) the move method really has my mind going, if only I could describe at the rate I imagine.
