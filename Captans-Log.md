@@ -23,3 +23,4 @@ A UML Class diagram is slowly coming together in the high level feature list iss
 
 **04/09/2019** Spent some time cleaning up #5 High Level Feature List. Putting all existing features into a table. from here I will go and uniformly rename all the feature issues so they match the list entries. Entries without links are yet to be described.
 
+**05/09/2019** Continued Describing 0.1.1.1.1 Floating Panel and 0.1.1.1 View. Completed clean up of high level features, renames all existing features and corrected their dependency lists. Created Feature List issue for 0.1.1.2.1 List Item which is the object that list box will display in its list.  
