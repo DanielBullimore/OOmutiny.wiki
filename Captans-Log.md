@@ -27,4 +27,4 @@ A UML Class diagram is slowly coming together in the high level feature list iss
 
 **06/09/2019** Completed 0.1.1.1 View feature description. Create Feature List issue for 0.4 Port.
 
-**10/09/2019** Yesterday I took a days leave to develop OoMutiny, I completed a feature description for the List Item class and tackled the big job, Game Loop feature description. Its not complete but some ideas were presented. 
+**10/09/2019** Yesterday I took a days leave to develop OoMutiny, I completed a feature description for the List Item class and tackled the big job, Game Loop feature description. Its not complete but some ideas were presented. And today I started describing 0.4 Ports.
