@@ -26,3 +26,5 @@ A UML Class diagram is slowly coming together in the high level feature list iss
 **05/09/2019** Continued Describing 0.1.1.1.1 Floating Panel and 0.1.1.1 View. Completed clean up of high level features, renames all existing features and corrected their dependency lists. Created Feature List issue for 0.1.1.2.1 List Item which is the object that list box will display in its list.
 
 **06/09/2019** Completed 0.1.1.1 View feature description. Create Feature List issue for 0.4 Port.
+
+**10/09/2019** Yesterday I took a days leave to develop OoMutiny, I completed a feature description for the List Item class and tackled the big job, Game Loop feature description. Its not complete but some ideas were presented. 
