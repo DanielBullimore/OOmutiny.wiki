@@ -30,3 +30,5 @@ A UML Class diagram is slowly coming together in the high level feature list iss
 **10/09/2019** Yesterday I took a days leave to develop OoMutiny, I completed a feature description for the List Item class and tackled the big job, Game Loop feature description. Its not complete but some ideas were presented. And today I started describing 0.4 Ports.
 
 **12/9/2019** I have created a feature description for Interrupt class, but I am starting to think the object could be replace by a public function within the Game Loop object itself. Also ran the existing test scripts for the master class to refresh my memory of where I left it. The test Results were recorded in a test results register issue.
+
+**13/09/2019** Written descriptions for Floating Panel nearly finished.
