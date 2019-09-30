@@ -33,4 +33,7 @@ A UML Class diagram is slowly coming together in the high level feature list iss
 
 **13/09/2019** Written descriptions for Floating Panel nearly finished.
 
+
 **16/09/2019** Finished Floating Panel description.
+
+**30/09/2019** Completed first milestone Core Feature List. all core features described. Only sanity check/cross check with uml remains.
