@@ -41,3 +41,5 @@ A UML Class diagram is slowly coming together in the high level feature list iss
 **01/10/2019** Uploaded UML final draft class diagram for CORE Features. Sanity check/cross check with UML still remains.
 
 **03/10/2019** No progress yesterday, I started work 3 hours early to try finish b4 the All Blacks Vs Canada rugby world cup match. I've been checking all the written feature descriptions today, fixed up 0.0 Master it was way out of sync and had some typos. Also the funReactor method has opened pointed out this system will likely need a process for developers to declare event reactions...
+
+**29/10/2019** I spent my hour today sanity checking all the features and their descriptions against the final draft UML diagram, correcting any inconsistency or insane feature designs. Closed Point, Color, web request and Port. Left Master open as its is most like to be affected sanity checking is sub classes.
