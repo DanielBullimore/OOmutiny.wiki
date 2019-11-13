@@ -46,6 +46,8 @@ A UML Class diagram is slowly coming together in the high level feature list iss
 
 **06/11/2019** Sanity checks for all features described in project stage one are complete. All CORE features are now ready for project two, Test Planing. UML class diagram for CORE features complete. Stage One Complete.
 
-** 11/11/19 ** Started test planning today and noticed no Prioritized Feature List has been published yet. This is the very next task to be done.
+**11/11/19** Started test planning today and noticed no Prioritized Feature List has been published yet. This is the very next task to be done.
 
-** 12.11.19 ** Completed Prioritized Feature List (now pinned to top off issues). Started writing testing plan for top priority 1.1.Interrupt
+**12/11/19** Completed Prioritized Feature List (now pinned to top off issues). Started writing testing plan for top priority 1.1.Interrupt
+
+**13/11/19** Have described programmatic testing of 1.1.Interrupt, next to specify pre and post test states.
