@@ -262,7 +262,7 @@ Classes will require comments similar to the function requirements except the cl
 	 *
 	 ***************************************************************************************************** 
 	 * Author:           Daniel
-	 * Authors email: daniel@spinningplanet.co.nz
+	 * Authors email: daniel@place.zone
 	 * Written:          04/09/2012
 	 *
 	 ******************************************************************************************************
