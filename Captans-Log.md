@@ -53,3 +53,6 @@ A UML Class diagram is slowly coming together in the high level feature list iss
 **13/11/19** Have described programmatic testing of 1.1.Interrupt, next to specify pre and post test states.
 
 **14/11/19** 1.1.Interrupt test planing continued by writing pre and post test memory state expectations.
+
+**27/12/2019** Had some time over xmass holidays and gave this project a kick in the gutts. First feature fully tested and delivered. 1.1.Interrupt. As a result I can confirm setInterval and setTimeout can call a function from with in a class so long as the instance is decleared globally. Moving on to plan the gameloop test.
+
