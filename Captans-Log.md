@@ -57,3 +57,5 @@ A UML Class diagram is slowly coming together in the high level feature list iss
 **27/12/2019** Had some time over xmass holidays and gave this project a kick in the gutts. First feature fully tested and delivered. 1.1.Interrupt. As a result I can confirm setInterval and setTimeout can call a function from with in a class so long as the instance is decleared globally. Moving on to plan the gameloop test.
 
 **01/01/20** Tossed emgineering practice out the window for the new year holidays and hacked my gameloop interupt out. Like the old school days. i guess we could still finish the test plan and test it l8rz. Happy new year. BOOM!
+
+**07/01/20** GameLoop and interupt very stable. Spent on hour today writting debug mode, incomplete as of now.
