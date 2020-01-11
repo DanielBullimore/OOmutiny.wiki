@@ -59,3 +59,5 @@ A UML Class diagram is slowly coming together in the high level feature list iss
 **01/01/20** Tossed emgineering practice out the window for the new year holidays and hacked my gameloop interupt out. Like the old school days. i guess we could still finish the test plan and test it l8rz. Happy new year. BOOM!
 
 **07/01/20** GameLoop and interupt very stable. Spent on hour today writting debug mode, incomplete as of now.
+
+**11/01/20** Spent the last four days completing the testing plans and testing phases for Master and Point classes, both are delivered. Might need to catch up on the documentation/file headers/comments before planing the next feature.
