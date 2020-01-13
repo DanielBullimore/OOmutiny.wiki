@@ -61,3 +61,7 @@ A UML Class diagram is slowly coming together in the high level feature list iss
 **07/01/20** GameLoop and interupt very stable. Spent on hour today writting debug mode, incomplete as of now.
 
 **11/01/20** Spent the last four days completing the testing plans and testing phases for Master and Point classes, both are delivered. Might need to catch up on the documentation/file headers/comments before planing the next feature.
+
+**12/01/20** Cleaned up code and comments, started testing plan for 0.2.Color.
+
+**13/01/20** Finished 0.2.Color testing plan and write testing program. Have also branched the repo for developing 0.2.Color feature.
