@@ -65,3 +65,5 @@ A UML Class diagram is slowly coming together in the high level feature list iss
 **12/01/20** Cleaned up code and comments, started testing plan for 0.2.Color.
 
 **13/01/20** Finished 0.2.Color testing plan and write testing program. Have also branched the repo for developing 0.2.Color feature.
+
+**14/01/20** just added a massive array to OoColor, all the html colors phew.
