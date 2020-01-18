@@ -69,3 +69,7 @@ A UML Class diagram is slowly coming together in the high level feature list iss
 **14/01/20** just added a massive array to OoColor, all the html colors phew.
 
 **16/01/20** Spent an hour warming the old RegExp machine up to validate colors. Commited a powerfull and untested 2 lines of code haha
+
+**18/01/20** Delivered OoColor feature.
+
+**19/01/20** Opened new branch for development of OoPointRegion and pushed the class file and code structure to it. Also started test planing for it.
