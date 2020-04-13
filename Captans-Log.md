@@ -73,3 +73,5 @@ A UML Class diagram is slowly coming together in the high level feature list iss
 **18/01/20** Delivered OoColor feature.
 
 **19/01/20** Opened new branch for development of OoPointRegion and pushed the class file and code structure to it. Also started test planing for it.
+
+**13/4/2020** last day of Easter break, I've been working on this project. There has been some hearty math going on to prove vectors can be used to animate movement of objects from one point in 3D space to another. So i know how to plot the points, calculate the vector and now i need work out who to break the movement over vector in small frames for animation. Kinda would have like to get some fishing or hunting in but this covid-19 pandemic is a load of bullshit. Also i have through a learning error created another branch for 0.1.1 region call ed OoRegion, new git client mistakes were made.
